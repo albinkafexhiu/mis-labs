@@ -9,7 +9,7 @@ This Flutter project displays a list of upcoming exams for the course "Моби�
 ## 📸 Screenshots
 
 ### Home Screen
-![Home Screen](screenshots/home_screen.png)
+![Home Screen](screenshots/home-screen.png)
 
 ### Detail Screen
-![Detail Screen](screenshots/detail_screen.png)
+![Detail Screen](screenshots/detail-screen.png)
